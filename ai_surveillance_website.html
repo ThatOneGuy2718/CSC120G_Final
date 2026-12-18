@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An educational website exploring the ethical issues of AI surveillance.">
+  <title>Watching the Watchers | The Ethics of AI Surveillance</title>
+  <style>
+    :root {
+      --bg: #0b1220; --panel: #121e30; --panel2: #17263b;
+      --text: #edf3fb; --muted: #b7c5d8; --accent: #65d6c4;
+      --accent2: #8db7ff; --line: #2b3c54; --warning: #ffd27a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    a { color: var(--accent); }
+    .wrap { width: min(1080px, 92%); margin: auto; }
+    header { background: linear-gradient(130deg, #10243b, #173b4a 65%, #1a2e4a); border-bottom: 1px solid var(--line); }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:18px 0; flex-wrap:wrap; }
+    .brand { font-weight:800; letter-spacing:.08em; color:var(--text); text-decoration:none; }
+    nav .links { display:flex; flex-wrap:wrap; gap:18px; }
+    nav .links a { color:var(--muted); text-decoration:none; font-size:.94rem; }
+    nav .links a:hover { color:var(--accent); }
+    .hero { padding:76px 0 84px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:.78rem; font-weight:700; }
+    h1 { font-size:clamp(2.5rem, 7vw, 5rem); line-height:1.04; max-width:850px; margin:14px 0 20px; }
+    .hero p { color:var(--muted); font-size:1.2rem; max-width:720px; }
+    .button { display:inline-block; margin-top:18px; padding:12px 18px; border-radius:8px; background:var(--accent); color:#07151b; font-weight:700; text-decoration:none; }
+    main { padding:42px 0 70px; }
+    section { margin:0 0 58px; scroll-margin-top:24px; }
+    h2 { font-size:2rem; margin:0 0 12px; }
+    h3 { margin:0 0 8px; color:var(--accent2); }
+    .intro { color:var(--muted); max-width:790px; margin-top:0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; margin-top:22px; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:13px; padding:21px; }
+    .card p { color:var(--muted); margin-bottom:0; }
+    .callout { border-left:4px solid var(--accent); background:var(--panel2); padding:20px 22px; border-radius:0 10px 10px 0; margin:22px 0; }
+    .callout strong { color:var(--accent); }
+    .two-col { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+    li { margin:8px 0; color:var(--muted); }
+    .source { padding:15px 0; border-bottom:1px solid var(--line); }
+    .source p { color:var(--muted); margin:5px 0; }
+    .tag { display:inline-block; font-size:.78rem; color:var(--accent); border:1px solid #34776e; border-radius:20px; padding:3px 9px; margin-bottom:8px; }
+    footer { border-top:1px solid var(--line); color:var(--muted); padding:24px 0 36px; font-size:.9rem; }
+    .small { font-size:.9rem; color:var(--muted); }
+    @media (max-width:600px) { .hero { padding:55px 0; } nav { align-items:flex-start; } nav .links { gap:12px; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#top">WATCHING THE WATCHERS</a>
+      <div class="links">
+        <a href="#how">How it works</a><a href="#uses">Uses</a><a href="#risks">Risks</a><a href="#solutions">Solutions</a><a href="#sources">Sources</a>
+      </div>
+    </nav>
+    <div class="hero" id="top">
+      <div class="eyebrow">Technology • Privacy • Ethics</div>
+      <h1>AI Surveillance:<br>Who Is Watching Us?</h1>
+      <p>Artificial intelligence can help identify security risks and organize enormous amounts of information. But when cameras, facial recognition, and automated tracking are used to monitor people, important questions about privacy, fairness, and personal freedom arise.</p>
+      <a class="button" href="#problem">Explore the issue</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="problem">
+    <h2>The ethical dilemma</h2>
+    <p class="intro">AI surveillance uses artificial intelligence to analyze information about people, often from cameras, images, location data, or online activity. It can support public safety, but it can also collect information about people who have not agreed to be monitored.</p>
+    <div class="callout"><strong>Central question:</strong> How can society use AI to improve safety without giving governments and companies excessive power to monitor people?</div>
+    <p>Surveillance becomes an ethical problem when people do not know they are being monitored, cannot challenge mistakes, or have little control over how information about them is stored and used. The issue is not simply whether the technology works. It is also who controls it, what limits apply, and who is held responsible.</p>
+  </section>
+
+  <section id="how">
+    <h2>How does AI surveillance work?</h2>
+    <p class="intro">AI surveillance systems analyze data and look for patterns. The exact process depends on the system, but it often follows these steps:</p>
+    <div class="grid">
+      <article class="card"><span class="tag">01 · Collect</span><h3>Gather information</h3><p>Cameras, sensors, databases, or online platforms collect images and other data.</p></article>
+      <article class="card"><span class="tag">02 · Analyze</span><h3>Use an AI model</h3><p>Software searches the information for patterns, objects, faces, or activity.</p></article>
+      <article class="card"><span class="tag">03 · Flag</span><h3>Produce a result</h3><p>The system may generate a match, alert, or risk score for a person to review.</p></article>
+      <article class="card"><span class="tag">04 · Act</span><h3>Make a decision</h3><p>An organization may use the result to investigate, monitor, or take another action.</p></article>
+    </div>
+    <p class="small">An AI result is a prediction, not proof. A possible match or alert should be checked carefully before it affects someone.</p>
+  </section>
+
+  <section id="uses">
+    <h2>Where is it used?</h2>
+    <div class="grid">
+      <article class="card"><h3>Public spaces</h3><p>Camera systems may analyze activity in transportation hubs, streets, or large venues.</p></article>
+      <article class="card"><h3>Law enforcement</h3><p>Facial recognition and other tools may be used to search for possible matches during investigations.</p></article>
+      <article class="card"><h3>Businesses</h3><p>Organizations may analyze video or digital activity to protect buildings, manage access, or detect unusual events.</p></article>
+      <article class="card"><h3>Online platforms</h3><p>Automated systems can analyze user activity and behavior to detect abuse, enforce rules, or personalize services.</p></article>
+    </div>
+  </section>
+
+  <section id="risks">
+    <h2>The ethical concerns</h2>
+    <div class="two-col">
+      <article class="card"><h3>Loss of privacy</h3><p>People may be tracked in public or online without understanding what is collected, how long it is kept, or who can access it.</p></article>
+      <article class="card"><h3>Bias and accuracy</h3><p>AI systems can make mistakes. Performance may also differ across demographic groups, creating unequal risks when the results are used to make decisions.</p></article>
+      <article class="card"><h3>Lack of consent</h3><p>People often cannot meaningfully choose whether to be recorded or whether their information is analyzed.</p></article>
+      <article class="card"><h3>Misuse and overreach</h3><p>Information collected for one purpose could later be used for a different purpose, including tracking people who are not suspected of wrongdoing.</p></article>
+      <article class="card"><h3>Limited transparency</h3><p>People may not know which systems are operating, what data they use, or how to challenge a decision.</p></article>
+      <article class="card"><h3>Chilling effects</h3><p>Knowing that activities may be tracked can discourage people from expressing themselves or attending lawful public events.</p></article>
+    </div>
+  </section>
+
+  <section id="benefits">
+    <h2>Are there benefits?</h2>
+    <p class="intro">AI surveillance is not automatically harmful. Under clear limits and careful oversight, some systems may help organizations review large amounts of information and identify situations that need attention.</p>
+    <ul>
+      <li>Can help security staff review large volumes of video more efficiently.</li>
+      <li>May help identify safety hazards or unusual events.</li>
+      <li>Can support investigations when used lawfully and with human review.</li>
+    </ul>
+    <p>The possible benefits do not remove the need to protect privacy, test accuracy, and prevent misuse.</p>
+  </section>
+
+  <section id="solutions">
+    <h2>A better way forward</h2>
+    <p class="intro">AI surveillance should be limited, transparent, and accountable. The goal should be to use technology for specific safety needs without creating unnecessary monitoring of everyone.</p>
+    <div class="grid">
+      <article class="card"><h3>1. Set clear limits</h3><p>Require a specific, documented purpose for surveillance and prohibit unrelated uses of collected data.</p></article>
+      <article class="card"><h3>2. Protect personal data</h3><p>Collect only what is necessary, limit retention, secure stored information, and restrict who can access it.</p></article>
+      <article class="card"><h3>3. Require human review</h3><p>Do not let an AI match or risk score alone determine serious outcomes for a person.</p></article>
+      <article class="card"><h3>4. Test for fairness</h3><p>Independently evaluate accuracy across groups and publish understandable information about system limits.</p></article>
+      <article class="card"><h3>5. Be transparent</h3><p>Tell the public where significant surveillance systems are used, what they do, and how complaints can be made.</p></article>
+      <article class="card"><h3>6. Create oversight</h3><p>Use independent audits, clear rules, and meaningful consequences when organizations misuse the technology.</p></article>
+    </div>
+    <div class="callout"><strong>My position:</strong> AI surveillance should not be used for broad, continuous tracking of the public. It should only be used for clearly defined purposes when the benefits are justified, safeguards are in place, and people can challenge harmful mistakes.</div>
+  </section>
+
+  <section id="conclusion">
+    <h2>Conclusion</h2>
+    <p class="intro">AI surveillance creates a difficult balance between public safety and individual freedom. The technology may be useful, but accuracy alone does not make its use ethical. Strong privacy protections, transparency, human oversight, and accountability are necessary. A safer society should not require giving up everyone's right to privacy.</p>
+  </section>
+
+  <section id="sources">
+    <h2>Research & sources</h2>
+    <p class="intro">These credible sources provide background on facial recognition, privacy, and the risks of AI systems. Add any required class materials and verify the specific claims you use in your final submission.</p>
+    <div class="source">
+      <h3>National Institute of Standards and Technology (NIST)</h3>
+      <p>Face Recognition Vendor Test (FRVT): demographic effects. NIST research examines how face-recognition error rates can vary across demographic groups.</p>
+      <a href="https://www.nist.gov/programs-projects/face-recognition-vendor-test-frvt">Read the NIST research</a>
+    </div>
+    <div class="source">
+      <h3>U.S. Government Accountability Office (GAO)</h3>
+      <p>Facial Recognition Technology: Federal Law Enforcement Agencies Should Better Assess Privacy and Other Risks. A report on federal agencies' use and oversight of facial recognition.</p>
+      <a href="https://www.gao.gov/products/gao-21-518">Read the GAO report</a>
+    </div>
+    <div class="source">
+      <h3>Office of the United Nations High Commissioner for Human Rights (OHCHR)</h3>
+      <p>The right to privacy in the digital age. UN material discussing privacy and human rights in the context of digital technologies.</p>
+      <a href="https://www.ohchr.org/en/issues/digitalage/pages/digitalageindex.aspx">Explore OHCHR digital-age resources</a>
+    </div>
+    <div class="source">
+      <h3>National Institute of Standards and Technology (NIST)</h3>
+      <p>AI Risk Management Framework. Guidance for organizations to identify and manage risks associated with AI systems.</p>
+      <a href="https://www.nist.gov/itl/ai-risk-management-framework">Read the AI Risk Management Framework</a>
+    </div>
+  </section>
+  <p class="small"><strong>Student project note:</strong> This is a starter website. Personalize the position and examples, add course materials, and follow your instructor's citation requirements before submitting.</p>
+</main>
+<footer><div class="wrap">WATCHING THE WATCHERS · An educational project about the ethics of AI surveillance</div></footer>
+</body>
+</html>
